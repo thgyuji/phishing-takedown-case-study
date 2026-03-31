@@ -93,10 +93,4 @@ Full evidence package (.zip with per-domain folders) submitted to:
 
 ---
 
-## Author
-
-**Thiago Yuji Lisse Nisizaka**
-Blockchain Intelligence and OSINT Analyst
-[linkedin.com/in/thgyuji](https://linkedin.com/in/thgyuji) | [github.com/thgyuji](https://github.com/thgyuji)
-
 Pro-bono investigation. No sensitive personal, financial, or victim data is published in this repository.
